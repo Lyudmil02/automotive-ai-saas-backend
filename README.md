@@ -1,4 +1,4 @@
-# Automotive Diagnostic AI – SaaS Backend
+# Automotive Diagnostic AI - SaaS Backend
 
 ## Overview
 Production-style SaaS backend that analyzes vehicle symptoms and diagnostic inputs using AI, translating technical data into clear, human-readable guidance with severity and safety assessment.
@@ -53,7 +53,7 @@ An AI-powered backend service that:
 ---
 
 ## Basic Flow
-Client → Authentication → Diagnose Request → AI Analysis → Save Report → API Response
+Client -> Authentication -> Diagnose Request -> AI Analysis -> Save Report -> API Response
 
 ---
 
