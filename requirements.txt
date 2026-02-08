@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+
+asyncpg
+aiosqlite
+
+python-jose
+passlib
+bcrypt
+
+openai
+httpx
